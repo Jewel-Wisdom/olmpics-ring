@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Olympic Rings — Canvas Project</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding-top: 40px;
+            background: #f4f4f4;
+        }
+
+        canvas {
+            border: 1px solid #ccc;
+            background: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Olympic Rings (Canvas)</h1>
+
+    <canvas id="olympicCanvas" width="600" height="300"></canvas>
+
+    <script>
+        const canvas = document.getElementById("olympicCanvas");
+        const ctx = canvas.getContext("2d");
+
+
+        function drawRing(x, y, color) {
+            ctx.beginPath();
+            ctx.lineWidth = 8;
+            ctx.strokeStyle = color;
+            ctx.arc(x, y, 60, 0, Math.PI * 2);
+            ctx.stroke();
+        }
+
+        drawRing(150, 120, "#0085C7"); 
+        drawRing(300, 120, "#000000"); 
+        drawRing(450, 120, "#DF0024");
+
+        drawRing(225, 180, "#F4C300");
+        drawRing(375, 180, "#009F3D");
+    </script>
+
+</body>
+
+</html>
